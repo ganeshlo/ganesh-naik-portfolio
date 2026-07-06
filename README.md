@@ -1,60 +1,137 @@
 # Ganesh Naik Portfolio
 
-Animated React portfolio for Ganesh Naik, built with Vite, React, CSS, Framer Motion, and Lucide icons.
+A modern, responsive, and animated personal portfolio website built with **React**, **Vite**, **Framer Motion**, and **Lucide React**. This portfolio showcases my professional profile, projects, technical skills, work experience, certifications, education, and resume.
 
-## Features
+## 🚀 Live Demo
 
-- Full-bleed animated hero section with custom generated visual asset
-- Resume-based sections for profile, experience, projects, skills, certifications, education, and contact
-- Downloadable resume from `public/resume/Ganesh_Naik_Resume.pdf`
-- Responsive layout for desktop, tablet, and mobile
-- GitHub Pages workflow included at `.github/workflows/deploy.yml`
+After deploying with GitHub Pages, your portfolio will be available at:
 
-## Run Locally
+`https://ganeshlo.github.io/ganesh-naik-portfolio/`
+
+---
+
+## 📌 Features
+
+* Modern and responsive UI
+* Smooth animations using Framer Motion
+* Hero section with animated effects
+* About Me section
+* Professional Experience
+* Projects showcase
+* Technical Skills
+* Certifications
+* Education
+* Contact section
+* Downloadable Resume
+* Optimized with Vite
+* GitHub Pages deployment via GitHub Actions
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* Vite
+* JavaScript
+* CSS3
+* Framer Motion
+* Lucide React
+
+---
+
+## 📂 Project Structure
+
+```text
+GaneshPortfolio/
+├── public/
+│   └── resume/
+│       └── Ganesh_Naik_Resume.pdf
+├── src/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ganeshlo/ganesh-naik-portfolio.git
+```
+
+Go to the project directory:
+
+```bash
+cd ganesh-naik-portfolio
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Build
+---
+
+## 📦 Build for Production
 
 ```bash
 npm run build
+```
+
+Preview the production build:
+
+```bash
 npm run preview
 ```
 
-## Push To GitHub
+---
 
-Create an empty repository on GitHub, then run:
+## 🚀 Deploy to GitHub Pages
 
-```bash
-cd /Users/ganesnai/Desktop/GaneshPortfolio
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-git push -u origin main
+This project includes a GitHub Actions workflow for automatic deployment.
+
+1. Push your project to GitHub.
+2. Open your repository.
+3. Go to **Settings → Pages**.
+4. Under **Build and deployment**, select **GitHub Actions**.
+5. Push changes to the `main` branch.
+6. GitHub Actions will automatically build and deploy the website.
+
+---
+
+## 📄 Resume
+
+The downloadable resume is located at:
+
+```text
+public/resume/Ganesh_Naik_Resume.pdf
 ```
 
-## Host Free On GitHub Pages
+---
 
-This project already includes a GitHub Actions workflow for Pages.
+## 👨‍💻 Author
 
-1. Push the project to GitHub.
-2. Open the repository on GitHub.
-3. Go to `Settings` > `Pages`.
-4. Under `Build and deployment`, set `Source` to `GitHub Actions`.
-5. Push to the `main` branch again, or run the `Deploy portfolio to GitHub Pages` workflow manually from the `Actions` tab.
-6. After deployment finishes, GitHub shows the live site URL in `Settings` > `Pages`.
+**Ganesh Naik**
 
-## Manual Deploy Option
+* GitHub: https://github.com/ganeshlo
+* LinkedIn: *(Add your LinkedIn profile URL here)*
+* Email: *(Add your email address here)*
 
-If you prefer the `gh-pages` branch method:
+---
 
-```bash
-npm run deploy
-```
+## 📜 License
 
-Then set GitHub Pages to deploy from the `gh-pages` branch.
+This project is licensed under the MIT License. Feel free to fork, modify, and use it for learning or personal portfolio purposes.
